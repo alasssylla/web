@@ -1,0 +1,93 @@
+/* =====================================================
+   style.css : la feuille de style de Pixel Arena
+   Tu écris tout ici, atelier après atelier.
+   ===================================================== */
+
+body {
+  margin: 0;
+  font-family: "Trebuchet MS", sans-serif;
+  background-color: #0E0B1F;
+  color: #F2F0FF;
+}
+.entete,
+.pied {
+  background-color: #070512; 
+
+}
+
+a {
+  color: #00E5FF;
+}
+img {
+  max-width: 100%;
+}
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+  color: #FF3D8B;
+}
+
+.hero {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)),
+                    url("../img/hero.jpg");
+  background-size: cover;
+  background-position: center;
+}
+main {
+max-width: 1000px;
+padding: 20px;
+margin: 0%;
+padding: 80px 30px;
+border-radius: 16px;
+
+}
+
+footer{
+
+}
+badge {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: 20px;
+  background-color: #FF3D8B;
+  color: white;
+}
+.bouton {
+  display: inline-block;
+  padding: 12px 26px;
+  border-radius: 30px;
+  background-color: #00E5FF;
+  color: #0E0B1F;
+  font-weight: bold;
+  text-decoration: none;
+}
+.menu,
+.reseaux {
+  list-style: none;
+  padding: 0;
+}
+.menu a {
+  color: white;
+  text-decoration: none;
+}
+
+.entete{
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+}
+.menu{
+   display: flex;
+   gap: 24px;
+}
+
+.grille{
+   display: grid;
+   gap: 20px;
+   grid-template-columns: repeat(4,1fr);
+}
+.tournois{
+   gap: 20px;
+   display: grid;
+   grid-template-columns: ;
+}
