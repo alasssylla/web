@@ -59,18 +59,15 @@ a:hover {
 
 .banniere {
     background-image: url('../img/bannieree.png');
-    background-size:cover;
+    background-size: cover;
+    background-position: center;
     background-repeat: no-repeat;
-    width:1200px;
-    height:300px;
+    width: 100%;
+    height: 350px;
+    box-sizing: border-box;
 }
 
-.overlay {
-    margin-top:50px;
-    background:rgba(0,0,0,0.50);
-    color:white;
-    padding:50px;
-}
+
 
 form {
     display: flex;
@@ -99,4 +96,66 @@ button {
     border: none;
     border-radius: 6px;
     cursor: pointer;
+}
+.conteneur-cartes {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    width: 90%;
+    margin: 40px auto;
+}
+
+.carte {
+    position: relative;
+    width: 100%;
+    height: 250px;
+    background-color: #222;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.carte img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+.badge {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    padding: 8px 12px;
+    background-color: #E5252A;
+    color: white;
+    border-radius: 5px;
+    font-size: 14px;
+    z-index: 2;
+}
+
+.rouge {
+    color: #ed1c24;
+}
+
+.btn-decouvrir {
+    display: inline-block;
+    padding: 15px 35px;
+    color: white;
+    text-decoration: none;
+    border: 2px solid #ed1c24;
+    border-radius: 30px;
+    font-size: 18px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn-decouvrir:hover {
+    background-color: #ed1c24;
+    color: white;
+}
+
+.btn-Acceuil{
+
+
 }
